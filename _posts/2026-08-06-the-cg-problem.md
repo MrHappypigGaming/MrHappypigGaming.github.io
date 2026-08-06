@@ -1,6 +1,6 @@
 ---
 title: "The CG Problem: an aft-duct layout that won't fly"
-date: 2026-08-06 12:00:00 +0800
+date: 2026-08-06 09:00:00 +0800
 categories: [Design, Structures]
 tags: [cg, balance, layout, propulsion]
 math: true
